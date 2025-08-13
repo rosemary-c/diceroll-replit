@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { formatCurrency } from "@/lib/craps-rules";
 import { GameSession } from "@shared/schema";
+import { cn } from "@/lib/utils";
 
 interface GameHeaderProps {
   session: GameSession | null;
@@ -34,10 +35,13 @@ export function GameHeader({ session, onSetBankroll, onShowHelp }: GameHeaderPro
           {/* Set Bankroll Button */}
           <Button 
             onClick={onSetBankroll}
-            className="bg-casino-gold hover:bg-yellow-500 text-black font-semibold transition-colors"
+            className={cn(
+              "bg-casino-gold hover:bg-yellow-500 text-black font-semibold transition-all duration-300",
+              (!session || parseFloat(session.bankroll) <= 0) && "animate-pulse ring-4 ring-casino-gold/50 scale-110"
+            )}
             data-testid="button-set-bankroll"
           >
-            Set Bankroll
+            {(!session || parseFloat(session.bankroll) <= 0) ? '🎲 Set Bankroll to Play' : 'Set Bankroll'}
           </Button>
           
           {/* Help Button */}

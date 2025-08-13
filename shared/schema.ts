@@ -79,7 +79,8 @@ export type BetType =
   | 'hard-4'
   | 'hard-6'
   | 'hard-8'
-  | 'hard-10';
+  | 'hard-10'
+  | 'hop-bets';
 
 export type GameState = 'comeout' | 'point';
 

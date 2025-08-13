@@ -66,6 +66,7 @@ export default {
         "casino-gold": "var(--casino-gold)",
         "casino-red": "var(--casino-red)",
         "casino-dark": "var(--casino-dark)",
+        "navy-900": "var(--navy-900)",
       },
       fontFamily: {
         sans: ["var(--font-sans)"],

@@ -63,6 +63,7 @@ export function CrapsTable({
             activeBets={activeBets}
             point={session?.point || null}
             isPlacingBet={isPlacingBet}
+            isDisabled={!session || parseFloat(session.bankroll) <= 0}
           />
         </div>
       </div>
