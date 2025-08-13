@@ -67,3 +67,15 @@ Preferred communication style: Simple, everyday language.
 - **React Query**: Server state caching and synchronization for smooth gameplay
 
 The architecture prioritizes type safety, real-time updates, and authentic casino gameplay while maintaining clean separation of concerns between game logic, data persistence, and user interface components.
+
+## Recent Updates
+
+### January 13, 2025 - Betting System Implementation
+- **Fixed Critical Payout Issue**: Resolved server-side betting logic where placeholder functions were preventing proper bet payouts
+- **Complete Craps Rules**: Implemented full Las Vegas craps rules on server including all bet types, proper payouts, and game state transitions
+- **Enhanced Table Layout**: Updated visual table layout to match authentic casino craps table design with proper betting area positioning
+- **Visual Improvements**: Added prominent bankroll setting prompts when game is disabled, improved disabled state overlay
+- **Proposition Bets**: Added complete proposition betting area with hard ways, any seven, any craps bets
+- **Documentation**: Created comprehensive README.md with setup instructions, gameplay guide, and technical architecture overview
+
+The game now fully supports authentic craps gameplay with working bet payouts, proper odds calculations, and real-time bankroll management.
